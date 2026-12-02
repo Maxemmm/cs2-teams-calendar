@@ -1,4 +1,13 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+CATEGORIES:BO3,Esports,CS2
+DESCRIPTION:Counter-Strike 2\nTournoi : Stage 3\nFormat : BO3\nDurée estimée : 4:00:00\nÉquipe suivie : Vitality\nStream : https://www.twitch.tv/pgl_cs2
+DURATION:PT4H
+DTSTART:20261202T090000Z
+SUMMARY:CS2: Vitality vs G2
+UID:4fc7f0fe-1938-4bf5-b446-247d7b3f0fcf@4fc7.org
+URL:https://www.twitch.tv/pgl_cs2
+END:VEVENT
 END:VCALENDAR
