@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-CATEGORIES:BO3,CS2,Esports
+CATEGORIES:Esports,BO3,CS2
 DESCRIPTION:Counter-Strike 2\nTournoi : Stage 3\nFormat : BO3\nDurée estimée : 4:00:00\nÉquipe suivie : Vitality\nStream : https://www.twitch.tv/CS2_maincast2
 DURATION:PT4H
 DTSTART:20261205T060000Z
 SUMMARY:CS2: NIP vs Vitality
-UID:eb133f81-b475-4ffe-9770-ffba49e1efe8@eb13.org
+UID:4a2e1789-7cb1-4c9e-a2fa-0c99b7faa70d@4a2e.org
 URL:https://www.twitch.tv/CS2_maincast2
 END:VEVENT
 END:VCALENDAR
