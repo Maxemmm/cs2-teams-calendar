@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-CATEGORIES:BO3,CS2,Esports
+CATEGORIES:Esports,BO3,CS2
 DESCRIPTION:Counter-Strike 2\nTournoi : Playoffs\nFormat : BO3\nDurée estimée : 4:00:00\nÉquipe suivie : Vitality\nStream : https://www.twitch.tv/PGL
 DURATION:PT4H
 DTSTART:20261211T090000Z
 SUMMARY:CS2: THE ONE vs Vitality
-UID:1d1df730-e64e-4060-aa69-46d360804ca5@1d1d.org
+UID:0c87f526-4300-4078-bcd2-c835839e79bd@0c87.org
 URL:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR
